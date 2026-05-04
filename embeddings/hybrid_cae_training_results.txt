@@ -1,0 +1,2 @@
+Model 50b_250hs_11fs_15fd_5p_hybrid_cae
+Best mean test loss: 0.05526827648282051

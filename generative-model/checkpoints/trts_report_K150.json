@@ -1,0 +1,33 @@
+{
+  "K": 150,
+  "synth_path": "generative-model/checkpoints/synth_K150.pt",
+  "class_names": [
+    "Pneumonia",
+    "COPD_Asthma",
+    "OtherLung",
+    "HeartFailure"
+  ],
+  "trts": {
+    "epoch": 1,
+    "auroc": 0.5163019665246569,
+    "per_class_auroc": [
+      0.5354029242918132,
+      0.5122659636266143,
+      0.4756525913532834,
+      0.5418863868269164
+    ],
+    "macro_f1": 0.0
+  },
+  "tstr": {
+    "epoch": 13,
+    "auroc": 0.5133188174452692,
+    "per_class_auroc": [
+      0.4898231564898232,
+      0.517713034541311,
+      0.5202859424312711,
+      0.5254531363186715
+    ],
+    "macro_f1": 0.3509240308667243
+  },
+  "trts_over_tstr_ratio": 1.0058114937111295
+}

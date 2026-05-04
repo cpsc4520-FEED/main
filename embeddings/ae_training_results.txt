@@ -1,0 +1,10 @@
+Model 150b_RELUa_1000hs_1hl_ae
+Best mean test loss: 0.015015777998736926
+Model 125b_RELUa_1000hs_1hl_ae
+Best mean test loss: 0.015733592212200165
+Model 100b_RELUa_1000hs_1hl_ae
+Best mean test loss: 0.018885683534400805
+Model 75b_RELUa_1000hs_1hl_ae
+Best mean test loss: 0.02757421774523599
+Model 50b_RELUa_1000hs_1hl_ae
+Best mean test loss: 0.05500329498733793

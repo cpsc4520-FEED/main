@@ -1,0 +1,507 @@
+
+Now training 150b_RELUa_1000hs_1hl_ae
+
+Mean train loss: 0.24408932136637823
+Mean test loss: 0.19674206631524221
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.17198771238327026
+Mean test loss: 0.1709617738212858
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.1635649757725852
+Mean test loss: 0.1649849627699171
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.15609498162354743
+Mean test loss: 0.15636791714600154
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.14219303987920284
+Mean test loss: 0.13980209508112498
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.12284090662641185
+Mean test loss: 0.11958203358309609
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.1007972074938672
+Mean test loss: 0.10004685606275286
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.08398175798356533
+Mean test loss: 0.08524422134671893
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.07148653508297034
+Mean test loss: 0.07493088873369354
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.06174129939505032
+Mean test loss: 0.06600399687886238
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.05699219674404178
+Mean test loss: 0.06199271817292486
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.051142153064055104
+Mean test loss: 0.0543481462768146
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.0449058377583112
+Mean test loss: 0.04990087555987494
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.04160415820245232
+Mean test loss: 0.0466406483735357
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.03864492808601686
+Mean test loss: 0.04434809461236
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.03645098435559443
+Mean test loss: 0.042144866926329475
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.0348137602476137
+Mean test loss: 0.04033820277878216
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.03334762481972575
+Mean test loss: 0.03872997313737869
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.031993732920714786
+Mean test loss: 0.037194604852369854
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.031016199649976834
+Mean test loss: 0.03602873773447105
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.029935554468205998
+Mean test loss: 0.03543578380984919
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.028839823457279375
+Mean test loss: 0.033859822633011
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02801370481029153
+Mean test loss: 0.03315870517066547
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.027152242405073985
+Mean test loss: 0.032135200553706715
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.026570389180311134
+Mean test loss: 0.031356003667627065
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02616818475403956
+Mean test loss: 0.03114235188279833
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02556816135932292
+Mean test loss: 0.029923414811491966
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.024948026718837873
+Mean test loss: 0.029791379081351415
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02441143543858613
+Mean test loss: 0.02920864788549287
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.023743040127945796
+Mean test loss: 0.02823461139840739
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02341385997299637
+Mean test loss: 0.028299790674022267
+Mean train loss: 0.02317508582824043
+Mean test loss: 0.027893609766449248
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02242843627131411
+Mean test loss: 0.02688341587781906
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02194267857287611
+Mean test loss: 0.02668290159532002
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02157967763819865
+Mean test loss: 0.026078979883875166
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.021174282567309483
+Mean test loss: 0.026019532765660967
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.02084925045658435
+Mean test loss: 0.025664137144173895
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.020648534343178784
+Mean test loss: 0.024901728811008588
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.020333018087382828
+Mean test loss: 0.025140288418957164
+Mean train loss: 0.02007808569552643
+Mean test loss: 0.024576496332883835
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.019612290364290987
+Mean test loss: 0.024090089968272617
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01953546310375844
+Mean test loss: 0.023835263880235807
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.018962537104796087
+Mean test loss: 0.02329160858477865
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01859948824026755
+Mean test loss: 0.023041152262261937
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.018455155360113298
+Mean test loss: 0.02306473920387881
+Mean train loss: 0.018248605807977065
+Mean test loss: 0.022478649924908365
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.017982007237151265
+Mean test loss: 0.022418744063803127
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.017873367128361548
+Mean test loss: 0.022140533796378543
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.017748106204505478
+Mean test loss: 0.021851824330432073
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.017670015604900464
+Mean test loss: 0.02197014300950936
+Mean train loss: 0.018846314932618822
+Mean test loss: 0.022249861221228327
+Mean train loss: 0.01766717547018613
+Mean test loss: 0.02275842827345644
+Mean train loss: 0.01780799892731011
+Mean test loss: 0.02277533576956817
+Mean train loss: 0.01688934806069093
+Mean test loss: 0.021110820717045238
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.016897525771387985
+Mean test loss: 0.02141823752650193
+Mean train loss: 0.017099323848794614
+Mean test loss: 0.021302744480116025
+Mean train loss: 0.01634793066685753
+Mean test loss: 0.02103478860642229
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.016261720763785497
+Mean test loss: 0.02019956854305097
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.015581275569275022
+Mean test loss: 0.020317382578338896
+Mean train loss: 0.01542347646318376
+Mean test loss: 0.019705556066972867
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01538500439242593
+Mean test loss: 0.019749589264392853
+Mean train loss: 0.015284496758665358
+Mean test loss: 0.01952390798500606
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01516043338259416
+Mean test loss: 0.019839277490973473
+Mean train loss: 0.015342627219589693
+Mean test loss: 0.019271225801536014
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.014968000551951783
+Mean test loss: 0.019219428300857544
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.014963607204013638
+Mean test loss: 0.019567846187523434
+Mean train loss: 0.014702947078538793
+Mean test loss: 0.01937290294361966
+Mean train loss: 0.014903474199984754
+Mean test loss: 0.01931360230914184
+Mean train loss: 0.0141996446597789
+Mean test loss: 0.01860377112669604
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.014036561695060559
+Mean test loss: 0.018386919317500933
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01383764682603734
+Mean test loss: 0.01831483335367271
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01382467124078955
+Mean test loss: 0.01836548319884709
+Mean train loss: 0.01380747729646308
+Mean test loss: 0.018353119625576904
+Mean train loss: 0.01411521517937737
+Mean test loss: 0.018089117216212407
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.013560311336602484
+Mean test loss: 0.017705511833940233
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.013427465621914183
+Mean test loss: 0.017837896810046265
+Mean train loss: 0.013292502478829451
+Mean test loss: 0.01754684772874628
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.013110365286203367
+Mean test loss: 0.017388183756598403
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012906329440219062
+Mean test loss: 0.017400752087788924
+Mean train loss: 0.012908839121727007
+Mean test loss: 0.01717558835766145
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012701124218957765
+Mean test loss: 0.01709680924458163
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01268200802483729
+Mean test loss: 0.016936627748821462
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012620448567239302
+Mean test loss: 0.01688870388482298
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012692391340221678
+Mean test loss: 0.018149768534515585
+Mean train loss: 0.014242779363745026
+Mean test loss: 0.019739818094032153
+Mean train loss: 0.014392845365884048
+Mean test loss: 0.02119346002915076
+Mean train loss: 0.014528327521735005
+Mean test loss: 0.022868641519120762
+Mean train loss: 0.013271146553701587
+Mean test loss: 0.016764772656772817
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012556226258831365
+Mean test loss: 0.016393887411270822
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.012450351945257612
+Mean test loss: 0.01717110550297158
+Mean train loss: 0.012720705974580986
+Mean test loss: 0.01763535650180919
+Mean train loss: 0.012001304820712124
+Mean test loss: 0.016457567922770977
+Mean train loss: 0.011868153565696307
+Mean test loss: 0.01633700169622898
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.011840285833126732
+Mean test loss: 0.016466170283300535
+Mean train loss: 0.011762570489996247
+Mean test loss: 0.016193563251623085
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01178974874450692
+Mean test loss: 0.015862294738846167
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.011561976912032281
+Mean test loss: 0.015932328067719936
+Mean train loss: 0.011555587008063282
+Mean test loss: 0.01595164050481149
+Mean train loss: 0.01137488179041871
+Mean test loss: 0.015609308145940304
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.011496990253882748
+Mean test loss: 0.016076854962323393
+Mean train loss: 0.0113154020759144
+Mean test loss: 0.01556440323059048
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01136170673583235
+Mean test loss: 0.01575496473482677
+Mean train loss: 0.01123668097092637
+Mean test loss: 0.015999982931784222
+Mean train loss: 0.011088000543947731
+Mean test loss: 0.015283308790198393
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01101231578338359
+Mean test loss: 0.015208484072770392
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.010920255345159344
+Mean test loss: 0.015136014803179674
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.010874634142965078
+Mean test loss: 0.015007902468953813
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.010861367053751434
+Mean test loss: 0.015128287885870253
+Mean train loss: 0.010876856378412672
+Mean test loss: 0.015022081456014089
+Mean train loss: 0.010862343345901795
+Mean test loss: 0.015203692418123995
+Mean train loss: 0.011081153693209802
+Mean test loss: 0.015372896966125284
+Mean train loss: 0.010779362271672912
+Mean test loss: 0.015325946999447686
+Mean train loss: 0.01089117829022663
+Mean test loss: 0.015881151093968322
+Mean train loss: 0.0109195184694337
+Mean test loss: 0.01591587598834719
+Mean train loss: 0.011201410288257259
+Mean test loss: 0.01503694017550775
+Mean train loss: 0.010823047520326716
+Mean test loss: 0.01523645328623908
+Mean train loss: 0.010896609763481788
+Mean test loss: 0.014536006509193353
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.01066349122473704
+Mean test loss: 0.014672336168587208
+Mean train loss: 0.011000567781073707
+Mean test loss: 0.01450133669589247
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.010454323042982392
+Mean test loss: 0.014629898060645376
+Mean train loss: 0.010433540845822011
+Mean test loss: 0.014370691164263658
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.010311793203332595
+Mean test loss: 0.014449033620102065
+Mean train loss: 0.010325431058715497
+Mean test loss: 0.014418041333556175
+Mean train loss: 0.010130212409421802
+Mean test loss: 0.014468998382134097
+Mean train loss: 0.010247392513390099
+Mean test loss: 0.014923576265573502
+Mean train loss: 0.010510902618989348
+Mean test loss: 0.01427949552557298
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009892969259193965
+Mean test loss: 0.013932658359408379
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009905685105227999
+Mean test loss: 0.014053801872900553
+Mean train loss: 0.009745138065357293
+Mean test loss: 0.01389914591397558
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009732515617672886
+Mean test loss: 0.013991642610302992
+Mean train loss: 0.009679447776371879
+Mean test loss: 0.013925568732832159
+Mean train loss: 0.00965865162600364
+Mean test loss: 0.013872709258326463
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.00960361202513533
+Mean test loss: 0.013720101809927396
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009525402681902051
+Mean test loss: 0.013714590109884739
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009357124118001334
+Mean test loss: 0.013622117361852102
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.00949672982096672
+Mean test loss: 0.013685035519301891
+Mean train loss: 0.009454155839713556
+Mean test loss: 0.013674320786127023
+Mean train loss: 0.009572249953635037
+Mean test loss: 0.014792570977338724
+Mean train loss: 0.009436256252229214
+Mean test loss: 0.013507313095033169
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.00919736289818372
+Mean test loss: 0.013560471391039235
+Mean train loss: 0.009141183125653438
+Mean test loss: 0.013476833035903317
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009230281924828887
+Mean test loss: 0.01347066621695246
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009257655391203505
+Mean test loss: 0.013747617070164
+Mean train loss: 0.009321229898237757
+Mean test loss: 0.0134703807000603
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009390746941789985
+Mean test loss: 0.013482572111700262
+Mean train loss: 0.0092954050217356
+Mean test loss: 0.01328600530645677
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.009087557272453393
+Mean test loss: 0.01335037952022893
+Mean train loss: 0.00904128557470228
+Mean test loss: 0.013287223875522614
+Mean train loss: 0.00919307763355651
+Mean test loss: 0.013585232996514865
+Mean train loss: 0.009689793522868837
+Mean test loss: 0.014106525773448604
+Mean train loss: 0.009578887772347246
+Mean test loss: 0.014237340140555586
+Mean train loss: 0.009689494002876537
+Mean test loss: 0.01375449595174619
+Mean train loss: 0.009104538076956357
+Mean test loss: 0.013371172494121961
+Mean train loss: 0.009363959094376437
+Mean test loss: 0.014600444851177079
+Mean train loss: 0.009327840825010623
+Mean test loss: 0.013289396651089191
+Mean train loss: 0.009390537909764265
+Mean test loss: 0.013250391531203474
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008954039625158268
+Mean test loss: 0.013000544027558394
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008922301399122392
+Mean test loss: 0.013068137690424919
+Mean train loss: 0.008810338747155453
+Mean test loss: 0.013108789388622557
+Mean train loss: 0.0089145368464025
+Mean test loss: 0.01317401190421411
+Mean train loss: 0.008954598152610873
+Mean test loss: 0.014644801217530454
+Mean train loss: 0.009674793907574244
+Mean test loss: 0.013042243995836802
+Mean train loss: 0.008755620153221701
+Mean test loss: 0.01310468717877354
+Mean train loss: 0.008725360634603671
+Mean test loss: 0.013061138136046273
+Mean train loss: 0.008502764760383539
+Mean test loss: 0.012832289428583213
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008557941964162248
+Mean test loss: 0.01296984324497836
+Mean train loss: 0.008431449582401131
+Mean test loss: 0.012693108857742377
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008448787465957659
+Mean test loss: 0.013201707841030188
+Mean train loss: 0.00860266457311809
+Mean test loss: 0.013297464033322675
+Mean train loss: 0.008391342391925198
+Mean test loss: 0.012582894946847643
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008292735171770411
+Mean test loss: 0.012872183828481607
+Mean train loss: 0.008351696272646742
+Mean test loss: 0.012564792963010924
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008304545323231391
+Mean test loss: 0.012687182719154018
+Mean train loss: 0.00837607289265309
+Mean test loss: 0.012523078359663486
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008422390790656209
+Mean test loss: 0.013450029173067637
+Mean train loss: 0.008423406381293066
+Mean test loss: 0.012565318761127335
+Mean train loss: 0.008345624415336974
+Mean test loss: 0.01323219681424754
+Mean train loss: 0.008243281144781836
+Mean test loss: 0.012807355528431279
+Mean train loss: 0.008161483249360961
+Mean test loss: 0.012475514385317053
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008089797039117132
+Mean test loss: 0.012390910780855588
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008081990044697054
+Mean test loss: 0.012652512506714888
+Mean train loss: 0.008162448166071304
+Mean test loss: 0.012429577963692802
+Mean train loss: 0.008078453929296561
+Mean test loss: 0.012347688765398093
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008075723208353989
+Mean test loss: 0.012330809874194009
+Test loss has decreased; saving to embeddings/150b_RELUa_1000hs_1hl_ae.pth
+Mean train loss: 0.008003431023098528
+Mean test loss: 0.012443243126784052
+Mean train loss: 0.008145023020915687
+Mean test loss: 0.012564712603177344
+Mean train loss: 0.008086803103131908
+Mean test loss: 0.012415672120239054
+Mean train loss: 0.008084900610681092
+Mean test loss: 0.012381444685161114
+Mean train loss: 0.008131282487218934
+Mean test loss: 0.012541826681366988
+Mean train loss: 0.008417839334080262
+Mean test loss: 0.012452512979507446
+Mean train loss: 0.008718770446388848
+Mean test loss: 0.012851589758481299
+Mean train loss: 0.008423977331923587
+Mean test loss: 0.012642400206199713
+Mean train loss: 0.008235689452184098
+Mean test loss: 0.012434691323765687
+Mean train loss: 0.008448437388454164
+Mean test loss: 0.012972347438335419
+Mean train loss: 0.008718510374559887
+Mean test loss: 0.012879063109202045
+Mean train loss: 0.009050786012916692
+Mean test loss: 0.012509165996951717
+Mean train loss: 0.008324089393551861
+Mean test loss: 0.01312118156680039
+Mean train loss: 0.008415138498613877
+Mean test loss: 0.012424144361700331
+Mean train loss: 0.008090438504171158
+Mean test loss: 0.012384949385055475
+Mean train loss: 0.00829622131173632
+Mean test loss: 0.013360157742031984
+
+Now training 125b_RELUa_1000hs_1hl_ae
+

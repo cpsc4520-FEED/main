@@ -1,0 +1,4 @@
+Model 150b_RELUa_1000hs_1hl_pca_ae
+Best mean test loss: 0.012062369313623224
+Model 125b_RELUa_1000hs_1hl_pca_ae
+Best mean test loss: 0.014453467912971973
